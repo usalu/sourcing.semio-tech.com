@@ -1,0 +1,13 @@
+{
+  "schema": "semio.plugin.component-receipt/v1",
+  "pluginId": "sourcing",
+  "packageId": "semio:sourcing",
+  "profile": "release",
+  "target": "wasm32-wasip2",
+  "wasmSha256": "dd036cbb6b6d75fdb01991e467a527889bdb8348215b4332b03aedf2bb9cc687",
+  "wasmBytes": 314834437,
+  "semanticDescriptorSha256": "6615ed50446ab17a9839bb04cd40b38a3d9f12a1ede59cc1fecf7fc3a62ad5f8",
+  "toolchain": "rustc 1.99.0-nightly (9f36de775bc636c8e88c31a173c2bcb6995956a0)",
+  "sourceTreeDigest": "43aa9f1a44cc2af0ffa83a929d13335425b0855064ab5e10b7d8742a817b7ffc",
+  "provenanceSha256": "bda483e814cfb81f2b9938727a5a3d331ff7e899cd2d07f3767bcc98d148b7b7"
+}
